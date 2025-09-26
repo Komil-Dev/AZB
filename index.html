@@ -44,52 +44,52 @@
 
 <body class="bg-white text-white touch-action: none; user-select:none">
 
-	<header class="fixed top-0 left-0 w-full header-transparent transition-all duration-300 ease-in-out z-40 h-[72px]"
+	<!-- Header -->
+	<!-- Header -->
+	<header
+		class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-xl border-b border-gray-200/50 transition-all duration-300 ease-in-out z-50"
 		id="mainHeader">
-		<div class="container mx-auto px-6 py-4 flex items-center justify-between h-full max-w-7xl">
+		<div class="container mx-auto px-6 py-3 flex items-center justify-between h-16 max-w-7xl">
 			<!-- Logo -->
-			<a href="./index.html" class="flex items-center space-x-2">
-				<div class="w-8 h-8 bg-green-700 rounded-lg flex items-center justify-center">
+			<a href="./index.html" class="flex items-center space-x-3 group">
+				<div
+					class="w-10 h-10 bg-gradient-to-br from-emerald-500 to-emerald-700 rounded-xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-105">
 					<span class="text-white font-bold text-sm">AZB</span>
 				</div>
-				<span class="font-bold text-xl text-gray-900">Abdushukur Zamin Baraka</span>
+				<span
+					class="font-semibold text-xl text-gray-900 tracking-tight group-hover:text-emerald-600 transition-colors duration-300">Abdushukur
+					Zamin Baraka</span>
 			</a>
 
 			<!-- Desktop Navigation -->
-			<nav class="hidden lg:flex items-center bg-gray-50 rounded-full px-2 py-1">
+			<nav class="hidden lg:flex items-center space-x-1 bg-gray-50/80 rounded-full px-2 py-1.5 backdrop-blur-sm">
 				<a href="./index.html"
-					class="flex items-center px-4 py-2 text-sm font-medium text-gray-600 hover:text-gray-900 hover:bg-white rounded-full transition-all duration-200">
-					<svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-							d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6">
-						</path>
-					</svg>
-					Home
+					class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-emerald-600 hover:bg-white rounded-full transition-all duration-200 relative overflow-hidden group">
+					<span class="relative z-10">Home</span>
+					<div
+						class="absolute inset-0 bg-gradient-to-r from-emerald-50 to-emerald-100 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+					</div>
 				</a>
 				<a href="./products.html"
-					class="flex items-center px-4 py-2 text-sm font-medium text-gray-600 hover:text-gray-900 hover:bg-white rounded-full transition-all duration-200">
-					<svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-							d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-					</svg>
-					Products
+					class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-emerald-600 hover:bg-white rounded-full transition-all duration-200 relative overflow-hidden group">
+					<span class="relative z-10">Products</span>
+					<div
+						class="absolute inset-0 bg-gradient-to-r from-emerald-50 to-emerald-100 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+					</div>
 				</a>
 				<a href="./aboutus.html"
-					class="flex items-center px-4 py-2 text-sm font-medium text-gray-600 hover:text-gray-900 hover:bg-white rounded-full transition-all duration-200">
-					<svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-							d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-					</svg>
-					About Us
+					class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-emerald-600 hover:bg-white rounded-full transition-all duration-200 relative overflow-hidden group">
+					<span class="relative z-10">About Us</span>
+					<div
+						class="absolute inset-0 bg-gradient-to-r from-emerald-50 to-emerald-100 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+					</div>
 				</a>
 				<a href="./contact.html"
-					class="flex items-center px-4 py-2 text-sm font-medium text-gray-600 hover:text-gray-900 hover:bg-white rounded-full transition-all duration-200">
-					<svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-							d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
-						</path>
-					</svg>
-					Contact
+					class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-emerald-600 hover:bg-white rounded-full transition-all duration-200 relative overflow-hidden group">
+					<span class="relative z-10">Contact</span>
+					<div
+						class="absolute inset-0 bg-gradient-to-r from-emerald-50 to-emerald-100 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+					</div>
 				</a>
 			</nav>
 
@@ -97,9 +97,10 @@
 			<div class="flex items-center space-x-4">
 				<a href="./contact.html">
 					<button
-						class="hidden lg:flex items-center px-6 py-2.5 bg-green-700 text-white rounded-full font-semibold text-sm transition-all duration-200 hover:bg-green-800">
+						class="hidden lg:flex items-center px-6 py-2.5 bg-gradient-to-r from-emerald-600 to-emerald-700 text-white rounded-full font-medium text-sm transition-all duration-300 hover:from-emerald-700 hover:to-emerald-800 shadow-lg hover:shadow-xl hover:scale-105 group">
 						<span>Order Now</span>
-						<svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+						<svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform duration-300"
+							fill="none" stroke="currentColor" viewBox="0 0 24 24">
 							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
 								d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
 						</svg>
@@ -107,8 +108,9 @@
 				</a>
 
 				<!-- Mobile Menu Button -->
-				<button id="menuButton" class="lg:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors">
-					<svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+				<button id="menuButton" class="lg:hidden p-2.5 rounded-xl hover:bg-gray-100 transition-colors group">
+					<svg class="w-6 h-6 text-gray-700 group-hover:text-emerald-600 transition-colors" fill="none"
+						stroke="currentColor" viewBox="0 0 24 24">
 						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
 							d="M4 6h16M4 12h16M4 18h16"></path>
 					</svg>
@@ -118,508 +120,442 @@
 
 		<!-- Mobile Menu -->
 		<div id="mobileMenu"
-			class="fixed inset-0 bg-white transform translate-x-full transition-transform duration-500 ease-in-out lg:hidden">
+			class="fixed inset-0 bg-white/95 backdrop-blur-xl transform translate-x-full transition-transform duration-500 ease-out lg:hidden z-50">
 			<div class="flex flex-col h-full">
-				<!-- Header Section -->
-				<div class="flex items-center justify-between p-6">
-					<div class="flex items-center space-x-3 animate-fade-in">
-						<span class="font-bold text-2xl text-gray-700 tracking-wide">Abdushukur Zamin Baraka</span>
-					</div>
-					<button id="closeButton"
-						class="p-3 rounded-full hover:bg-gray-100 active:bg-gray-200 transition-all duration-200 group">
-						<svg class="w-6 h-6 text-gray-600 group-hover:text-gray-800 transition-colors" fill="none"
+				<!-- Mobile Header -->
+				<div class="flex items-center justify-between p-6 border-b border-gray-100">
+					<span class="font-semibold text-xl text-gray-900">Menu</span>
+					<button id="closeButton" class="p-2.5 rounded-xl hover:bg-gray-100 transition-colors group">
+						<svg class="w-6 h-6 text-gray-700 group-hover:text-emerald-600 transition-colors" fill="none"
 							stroke="currentColor" viewBox="0 0 24 24">
-							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
 								d="M6 18L18 6M6 6l12 12"></path>
 						</svg>
 					</button>
 				</div>
 
-				<!-- Navigation Links -->
-				<nav class="flex-1 flex flex-col justify-center space-y-3 px-6 py-8">
+				<!-- Mobile Navigation -->
+				<nav class="flex-1 p-6 space-y-2">
 					<a href="./index.html"
-						class="group relative text-left py-5 px-6 text-lg font-medium text-gray-800 transition-all duration-300 rounded-xl border border-transparent flex items-center space-x-4 hover:bg-gradient-to-r hover:from-green-50 hover:to-emerald-50">
-						<svg class="w-6 h-6 text-green-600 transition-colors" fill="none" stroke="currentColor"
-							viewBox="0 0 24 24">
-							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-								d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
-						</svg>
-						<span class="relative z-10">Home</span>
+						class="block py-4 px-4 text-lg font-medium text-gray-800 hover:text-emerald-600 hover:bg-emerald-50 rounded-xl transition-all duration-200">
+						Home
 					</a>
 					<a href="./products.html"
-						class="group relative text-left py-5 px-6 text-lg font-medium text-gray-800 transition-all duration-300 rounded-xl border border-transparent flex items-center space-x-4 hover:bg-gradient-to-r hover:from-green-50 hover:to-emerald-50">
-						<svg class="w-6 h-6 text-green-600 transition-colors" fill="none" stroke="currentColor"
-							viewBox="0 0 24 24">
-							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-								d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M9 21V9a2 2 0 212-2h2a2 2 0 212 2v12" />
-						</svg>
-						<span class="relative z-10">Products</span>
+						class="block py-4 px-4 text-lg font-medium text-gray-800 hover:text-emerald-600 hover:bg-emerald-50 rounded-xl transition-all duration-200">
+						Products
 					</a>
 					<a href="./aboutus.html"
-						class="group relative text-left py-5 px-6 text-lg font-medium text-gray-800 transition-all duration-300 rounded-xl border border-transparent flex items-center space-x-4 hover:bg-gradient-to-r hover:from-green-50 hover:to-emerald-50">
-						<svg class="w-6 h-6 text-green-600 transition-colors" fill="none" stroke="currentColor"
-							viewBox="0 0 24 24">
-							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-								d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-						</svg>
-						<span class="relative z-10">About Us</span>
+						class="block py-4 px-4 text-lg font-medium text-gray-800 hover:text-emerald-600 hover:bg-emerald-50 rounded-xl transition-all duration-200">
+						About Us
 					</a>
 					<a href="./contact.html"
-						class="group relative text-left py-5 px-6 text-lg font-medium text-gray-800 transition-all duration-300 rounded-xl border border-transparent flex items-center space-x-4 hover:bg-gradient-to-r hover:from-green-50 hover:to-emerald-50">
-						<svg class="w-6 h-6 text-green-600 transition-colors" fill="none" stroke="currentColor"
-							viewBox="0 0 24 24">
-							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-								d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-						</svg>
-						<span class="relative z-10">Contact</span>
+						class="block py-4 px-4 text-lg font-medium text-gray-800 hover:text-emerald-600 hover:bg-emerald-50 rounded-xl transition-all duration-200">
+						Contact
 					</a>
 				</nav>
 
-				<!-- Social Media Footer -->
-				<div class="p-6 border-t border-gray-100 bg-gray-50">
-					<div class="text-center mb-4">
-						<p class="text-sm text-gray-600 font-medium">Follow Us</p>
-					</div>
-					<div class="flex justify-center space-x-4">
-						<a href="https://t.me/AZB710" target="_blank" rel="noopener noreferrer" aria-label="Telegram"
-							class="group w-12 h-12 bg-white hover:bg-green-600 rounded-2xl flex items-center justify-center transition-all duration-300 shadow-md hover:shadow-xl transform hover:scale-110 hover:-translate-y-1 border border-gray-200">
-							<svg class="w-5 h-5 text-green-600 group-hover:text-white transition-colors"
-								fill="currentColor" viewBox="0 0 24 24">
-								<path
-									d="M9.95 16.568l-.401 5.334c.574 0 .823-.247 1.129-.543l2.7-2.579 5.591 4.106c1.026.568 1.76.27 2.032-.951l3.678-17.26c.372-1.752-.654-2.43-1.684-2.008L1.39 9.73c-1.723.673-1.703 1.637-.295 2.07l5.706 1.783 13.241-8.343c.623-.388 1.19-.173.723.215L9.95 16.568z" />
-							</svg>
-						</a>
-						<a href="https://wa.me/+998942582789" target="_blank" rel="noopener noreferrer"
-							aria-label="WhatsApp"
-							class="group w-12 h-12 bg-white hover:bg-green-600 rounded-2xl flex items-center justify-center transition-all duration-300 shadow-md hover:shadow-xl transform hover:scale-110 hover:-translate-y-1 border border-gray-200">
-							<svg class="w-5 h-5 text-green-600 group-hover:text-white transition-colors"
-								fill="currentColor" viewBox="0 0 32 32">
-								<path
-									d="M16.002 2.667c-7.334 0-13.333 6-13.333 13.333 0 2.354.616 4.666 1.786 6.713L2.667 29.333l6.794-1.758a13.22 13.22 0 006.54 1.76c7.333 0 13.333-6 13.333-13.333 0-7.333-6-13.335-13.332-13.335zm0 24a10.67 10.67 0 01-5.427-1.427l-.386-.23-4.027 1.04 1.077-3.927-.254-.4A10.586 10.586 0 015.335 16c0-5.89 4.776-10.667 10.667-10.667S26.669 10.11 26.669 16s-4.777 10.667-10.667 10.667zm5.854-8.005c-.32-.16-1.894-.933-2.188-1.04-.293-.107-.506-.16-.72.16-.213.32-.827 1.04-1.013 1.253-.187.213-.374.24-.694.08-.32-.16-1.351-.498-2.574-1.587-.951-.848-1.594-1.894-1.781-2.214-.187-.32-.02-.493.14-.653.144-.144.32-.374.48-.56.16-.187.213-.32.32-.534.107-.213.053-.4-.027-.56-.08-.16-.72-1.734-.987-2.374-.267-.64-.533-.533-.72-.533-.187 0-.4-.027-.614-.027-.213 0-.56.08-.854.4-.293.32-1.12 1.093-1.12 2.667s1.147 3.093 1.307 3.307c.16.213 2.267 3.466 5.494 4.866.767.334 1.367.533 1.834.68.774.24 1.48.2 2.04.12.62-.093 1.894-.774 2.161-1.52.267-.747.267-1.387.187-1.52-.08-.133-.293-.213-.614-.373z" />
-							</svg>
-						</a>
-					</div>
+				<!-- Mobile CTA -->
+				<div class="p-6 border-t border-gray-100">
+					<a href="./contact.html">
+						<button
+							class="w-full bg-gradient-to-r from-emerald-600 to-emerald-700 text-white font-medium py-4 rounded-xl hover:from-emerald-700 hover:to-emerald-800 transition-all duration-300 shadow-lg">
+							Order Now
+						</button>
+					</a>
 				</div>
 			</div>
 		</div>
 	</header>
 
+	<!-- Hero Section -->
+	<div class="relative w-full min-h-screen overflow-hidden">
+		<!-- Single Hero Background -->
+		<div class="absolute inset-0">
+			<div class="h-full flex items-center justify-center text-center relative overflow-hidden bg-cover bg-center transition-all duration-700"
+				style="background-image: url('https://amazingfoodanddrink.com/wp-content/uploads/2022/05/Gemini_Generated_Ima._imresizer.jpg')">
 
+				<!-- Gradient overlays -->
+				<div class="absolute inset-0 bg-gradient-to-br from-black/60 via-black/40 to-transparent"></div>
+				<div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
 
-	<script>
-		// Header scroll effect and mobile menu functionality
-		document.addEventListener('DOMContentLoaded', function () {
-			const header = document.getElementById('mainHeader');
-			const menuButton = document.getElementById('menuButton');
-			const mobileMenu = document.getElementById('mobileMenu');
-			const closeButton = document.getElementById('closeButton');
-			let lastScrollY = window.scrollY;
-			let ticking = false;
+				<!-- Hero content -->
+				<div class="container mx-auto px-6 relative z-10 max-w-4xl">
+					<div class="space-y-12 text-center">
+						<div class="space-y-8 animate-fade-in-up">
+							<!-- Badge -->
+							<div
+								class="inline-flex items-center bg-white/10 backdrop-blur-md px-6 py-3 rounded-full border border-white/20 shadow-lg hover:bg-white/20 hover:scale-105 transition-all duration-300 cursor-pointer group mx-auto">
+								<div
+									class="w-2 h-2 bg-emerald-400 rounded-full mr-3 animate-pulse group-hover:bg-emerald-300">
+								</div>
+								<span
+									class="text-white font-semibold text-sm tracking-wide group-hover:text-emerald-100">
+									Premium Dried Fruits Collection
+								</span>
+							</div>
 
-			// Function to update header background based on scroll
-			function updateHeader() {
-				const currentScrollY = window.scrollY;
+							<!-- Headings -->
+							<div class="space-y-4">
+								<h1
+									class="text-2xl sm:text-3xl lg:text-5xl font-black text-white leading-tight tracking-tight animate-slide-in-left">
+									Nature's Finest
+								</h1>
+								<h2
+									class="text-4xl sm:text-5xl lg:text-6xl font-black bg-[#009E60] bg-clip-text text-transparent leading-tight animate-slide-in-right">
+									Dried Fruits
+								</h2>
+								<!-- Animated underline -->
+								<div
+									class="w-24 h-1 bg-gradient-to-r from-emerald-400 to-emerald-600 mx-auto animate-expand">
+								</div>
+							</div>
 
-				// Only apply scroll effects on mobile (below lg breakpoint)
-				if (window.innerWidth < 1024) {
-					if (currentScrollY > 50) {
-						header.classList.remove('header-transparent');
-						header.classList.add('header-scrolled');
-					} else {
-						header.classList.remove('header-scrolled');
-						header.classList.add('header-transparent');
-					}
-				} else {
-					// On desktop, always keep the backdrop blur
-					header.classList.remove('header-transparent');
-					header.classList.remove('header-scrolled');
-					header.style.backgroundColor = 'rgba(255, 255, 255, 0.8)';
-					header.style.backdropFilter = 'blur(10px)';
-				}
-
-				lastScrollY = currentScrollY;
-				ticking = false;
-			}
-
-			// Optimized scroll handler using requestAnimationFrame
-			function onScroll() {
-				if (!ticking) {
-					requestAnimationFrame(updateHeader);
-					ticking = true;
-				}
-			}
-
-			// Mobile menu handlers
-			function openMobileMenu() {
-				mobileMenu.classList.remove('translate-x-full');
-				mobileMenu.classList.add('translate-x-0');
-				document.body.style.overflow = 'hidden';
-			}
-
-			function closeMobileMenu() {
-				mobileMenu.classList.remove('translate-x-0');
-				mobileMenu.classList.add('translate-x-full');
-				document.body.style.overflow = 'auto';
-			}
-
-			// Event listeners
-			window.addEventListener('scroll', onScroll, { passive: true });
-			window.addEventListener('resize', updateHeader);
-			menuButton.addEventListener('click', openMobileMenu);
-			closeButton.addEventListener('click', closeMobileMenu);
-
-			// Close mobile menu when clicking on menu links
-			const mobileMenuLinks = mobileMenu.querySelectorAll('a[href]');
-			mobileMenuLinks.forEach(link => {
-				link.addEventListener('click', closeMobileMenu);
-			});
-
-			// Close mobile menu when clicking outside
-			mobileMenu.addEventListener('click', function (e) {
-				if (e.target === mobileMenu) {
-					closeMobileMenu();
-				}
-			});
-
-			// Handle escape key
-			document.addEventListener('keydown', function (e) {
-				if (e.key === 'Escape' && !mobileMenu.classList.contains('translate-x-full')) {
-					closeMobileMenu();
-				}
-			});
-
-			// Initial header state
-			updateHeader();
-		});
-
-		// Handle window resize for responsive behavior
-		window.addEventListener('resize', function () {
-			const mobileMenu = document.getElementById('mobileMenu');
-
-			// Close mobile menu if window is resized to desktop
-			if (window.innerWidth >= 1024) {
-				mobileMenu.classList.add('translate-x-full');
-				document.body.style.overflow = 'auto';
-			}
-		});
-	</script>
-
-
-	<div class="relative w-screen h-[100vh] overflow-hidden bg-gradient-to-br from-amber-50 to-orange-100">
-		<!-- Slide 1 - Premium Dates -->
-		<div class="slide-image absolute inset-0 transition-all duration-1000 ease-in-out opacity-100" data-slide="0">
-			<div class=" h-full flex items-center justify-center fruit-bg-5  relative overflow-hidden bg-cover bg-center object-cover"
-				style="background-image: url('./Assets/img/AZBMain1.jpg') ">
-				<div class="absolute inset-0 bg-gradient-to-r from-black/30 to-black/10"></div>
-				<div class="text-center space-y-8 p-8 pt-32 relative z-10 slide-in">
-
-					<div class="space-y-6">
-						<div
-							class="inline-block bg-gradient-to-r from-orange-500/80 to-red-500/80 px-8 py-3 rounded-full backdrop-blur-sm border border-white/20">
-							<span class="text-white font-bold text-md">Premium Dried Fruits Collection</span>
+							<!-- Paragraph -->
+							<p
+								class="text-white/90 text-lg sm:text-xl lg:text-2xl max-w-3xl mx-auto leading-relaxed font-light animate-fade-in-delayed">
+								Discover our exquisite selection of premium dried fruits - from golden raisins to sweet
+								apricots, each carefully selected for exceptional quality and taste.
+							</p>
 						</div>
-						<h3 class="text-6xl font-extrabold text-white mb-6 drop-shadow-2xl tracking-tight">Nature's
-							Finest Dried Fruits
-						</h3>
-						<p class="text-white text-xl drop-shadow-lg max-w-2xl mx-auto leading-relaxed">Discover our
-							exquisite selection of premium dried fruits - from golden raisins to sweet apricots, each
-							carefully selected for exceptional quality and taste</p>
-					</div>
-					<div
-						class="bg-white/10 rounded-3xl p-4 md:p-8 max-w-sm md:max-w-lg mx-auto border border-white/20 shadow-2xl">
 
-						<div class="text-lg md:text-2xl text-white/95 drop-shadow mb-4 md:mb-8 font-semibold">Explore
-							Our Complete Range</div>
-						<div class="space-y-3">
+						<!-- Buttons -->
+						<div class="flex flex-col sm:flex-row gap-6 justify-center animate-slide-up-delayed">
 							<a href="./products.html">
 								<button
-									class="w-full bg-green-800 text-white font-bold py-3 md:py-5 px-6 md:px-10 rounded-full hover:bg-green-900 transition-all duration-300 shadow-xl transform hover:scale-105 hover:shadow-2xl text-sm md:text-base">
-									View All Products
+									class="group relative bg-white/90 hover:bg-white text-gray-900 font-bold py-4 px-12 rounded-xl transition-all duration-500 shadow-2xl hover:shadow-3xl transform hover:-translate-y-2 hover:scale-105 backdrop-blur-sm border border-white/20 overflow-hidden">
+									<div
+										class="absolute inset-0 bg-gradient-to-r from-emerald-500/10 to-emerald-600/10 translate-x-full  duration-500">
+									</div>
+									<span class="relative z-10 flex items-center justify-center">
+										View All Products
+										<svg class="w-5 h-5 ml-3 transition-all duration-300" fill="none"
+											stroke="currentColor" viewBox="0 0 24 24">
+											<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+												d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+										</svg>
+									</span>
 								</button>
 							</a>
+
+							<button
+								class="group relative bg-transparent border-2 border-white/30 hover:border-emerald-400 text-white font-bold py-4 px-12 rounded-xl transition-all duration-500 hover:bg-white/10 backdrop-blur-sm transform hover:scale-105 overflow-hidden">
+								<div
+									class="absolute inset-0 bg-[#013220] opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+								</div>
+								<span
+									class="relative z-10 flex items-center justify-center group-hover:text-emerald-300 transition-colors duration-300">
+									Learn More
+									<svg class="w-5 h-5 ml-3 group-hover:rotate-12 transition-transform duration-300"
+										fill="none" stroke="currentColor" viewBox="0 0 24 24">
+										<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+											d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+									</svg>
+								</span>
+							</button>
+						</div>
+
+						<!-- Features -->
+
+					</div>
+				</div>
+
+				<!-- Scroll indicator -->
+				<div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce cursor-pointer group"
+					onclick="scrollToNext()">
+					<div
+						class="w-6 h-10 border-2 border-white/40 rounded-full flex justify-center group-hover:border-emerald-400 transition-colors duration-300">
+						<div
+							class="w-1 h-3 bg-white/60 rounded-full mt-2 animate-scroll-indicator group-hover:bg-emerald-400">
 						</div>
 					</div>
 				</div>
 			</div>
 		</div>
-
-		<!-- Slide 2 - Kizilcha Raisins -->
-		<div class="slide-image absolute inset-0 transition-all duration-1000 ease-in-out opacity-0" data-slide="1">
-			<div class=" h-full flex items-center justify-center fruit-bg-5  relative overflow-hidden bg-cover bg-center"
-				style="background-image: url('./Assets/img/AzbRaisins.jpg') ">
-				<div class=" absolute inset-0 bg-gradient-to-b from-purple-900/40 to-black/20"></div>
-				<div class="text-center space-y-8 p-8 pt-32 relative z-10">
-
-					<div class="space-y-6">
-						<div
-							class="inline-block bg-transparent px-8 py-3 rounded-full backdrop-blur-sm border border-white/20">
-							<span class="text-white font-bold text-xl">Kizilcha Raisins</span>
-						</div>
-						<h3 class="text-6xl font-extrabold text-white mb-6 drop-shadow-2xl tracking-tight">Premium
-							Kizilcha Raisins</h3>
-						<p class="text-white text-xl drop-shadow-lg max-w-2xl mx-auto leading-relaxed">Authentic Uzbek
-							kizilcha raisins with their distinctive sweet flavor and natural crimson color - a true
-							delicacy from traditional vineyards</p>
-					</div>
-					<div
-						class="bg-white/10 rounded-3xl p-4 md:p-8 max-w-sm md:max-w-lg mx-auto border border-white/20 shadow-2xl">
-
-						<div class="text-2xl text-white/95 drop-shadow mb-8 font-semibold">Traditional Uzbek Heritage
-						</div>
-						<div class="space-y-3">
-							<a href="./products.html">
-								<button
-									class="w-full bg-green-800 text-white font-bold py-5 px-10 rounded-full hover:bg-green-900 transition-all duration-300 shadow-xl transform hover:scale-105 hover:shadow-2xl">
-									Discover Kizilcha
-								</button>
-							</a>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-
-		<!-- Slide 3 - Apricots -->
-		<div class="slide-image absolute inset-0 transition-all duration-1000 ease-in-out opacity-0" data-slide="2">
-			<div class=" h-full flex items-center justify-center fruit-bg-5  relative overflow-hidden bg-cover bg-center"
-				style="background-image: url('./Assets/img/Azbapricots.jpg') ">
-				<div class=" absolute inset-0 bg-gradient-to-tr from-orange-800/40 to-yellow-600/20"></div>
-				<div class="text-center space-y-8 p-8 pt-32 relative z-10">
-
-					<div class="space-y-6">
-						<div
-							class="inline-block bg-gradient-to-r from-orange-600/80 to-yellow-500/80 px-8 py-3 rounded-full backdrop-blur-sm border border-white/20">
-							<span class="text-white font-bold text-xl">Premium Apricots</span>
-						</div>
-						<h3 class="text-6xl font-extrabold text-white mb-6 drop-shadow-2xl tracking-tight">Sun-Dried
-							Apricots</h3>
-						<p class="text-white text-xl drop-shadow-lg max-w-2xl mx-auto leading-relaxed">Naturally
-							sun-dried apricots bursting with flavor and nutrients - perfectly chewy texture with an
-							intense fruity sweetness</p>
-					</div>
-					<div
-						class="bg-white/10 rounded-3xl p-4 md:p-8 max-w-sm md:max-w-lg mx-auto border border-white/20 shadow-2xl">
-
-						<div class="text-2xl text-white/95 drop-shadow mb-8 font-semibold">Nature's Golden Treasures
-						</div>
-						<div class="space-y-3">
-							<a href="./products.html">
-								<button
-									class="w-full bg-green-800 text-white font-bold py-5 px-10 rounded-full hover:bg-green-900 transition-all duration-300 shadow-xl transform hover:scale-105 hover:shadow-2xl">
-									Shop Apricots
-								</button>
-							</a>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-
-		<!-- Slide 4 - Mixed Raisins -->
-		<div class="slide-image absolute inset-0 transition-all duration-1000 ease-in-out opacity-0" data-slide="3">
-			<div class=" h-full flex items-center justify-center fruit-bg-5  relative overflow-hidden bg-cover bg-center"
-				style="background-image: url('./Assets/img/130082.jpeg') ">
-				<div class=" absolute inset-0 bg-transparent"></div>
-				<div class="text-center space-y-8 p-8 pt-32 relative z-10">
-
-					<div class="space-y-6">
-						<div
-							class="inline-block bg-transparent px-8 py-3 rounded-full backdrop-blur-sm border border-white/20">
-							<span class="text-white font-bold text-xl">Mixed Raisins Variety</span>
-						</div>
-						<h3 class="text-6xl font-extrabold text-white mb-6 drop-shadow-2xl tracking-tight">Premium Mixed
-							Raisins</h3>
-						<p class="text-white text-xl drop-shadow-lg max-w-2xl mx-auto leading-relaxed">A perfect blend
-							of different raisin varieties - combining the best flavors and textures for the ultimate
-							snacking experience</p>
-					</div>
-					<div
-						class="bg-white/10 rounded-3xl p-4 md:p-8 max-w-sm md:max-w-lg mx-auto border border-white/20 shadow-2xl">
-
-						<div class="text-2xl text-white/95 drop-shadow mb-8 font-semibold">Variety Pack Excellence</div>
-						<div class="space-y-3">
-							<a href="./products.html">
-								<button
-									class="w-full bg-green-800 text-white font-bold py-5 px-10 rounded-full hover:bg-green-900 transition-all duration-300 shadow-xl transform hover:scale-105 hover:shadow-2xl">
-									Try Mixed Pack
-								</button>
-							</a>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-
-		<!-- Slide 5 - Golden Raisins -->
-		<div class="slide-image absolute inset-0 transition-all duration-1000 ease-in-out opacity-0" data-slide="4">
-			<div class=" h-full flex items-center justify-center fruit-bg-5  relative overflow-hidden bg-cover bg-center"
-				style="background-image: url('./Assets/img/azbproduct.jpg') ">
-				<div class=" absolute inset-0 bg-gradient-to-tl from-yellow-700/40 to-amber-600/30"></div>
-				<div class="text-center space-y-8 p-8 pt-32 relative z-10">
-
-					<div class="space-y-6">
-						<div
-							class="inline-block bg-gradient-to-r from-yellow-600/80 to-amber-500/80 px-8 py-3 rounded-full backdrop-blur-sm border border-white/20">
-							<span class="text-white font-bold text-xl">Golden Raisins</span>
-						</div>
-						<h3 class="text-6xl font-extrabold text-white mb-6 drop-shadow-2xl tracking-tight">Premium
-							Golden Raisins</h3>
-						<p class="text-white text-xl drop-shadow-lg max-w-2xl mx-auto leading-relaxed">Lustrous golden
-							raisins with their signature tender texture and delicate sweetness - the crown jewel of our
-							dried fruit collection</p>
-					</div>
-					<div
-						class="bg-white/10 rounded-3xl p-4 md:p-8 max-w-sm md:max-w-lg mx-auto border border-white/20 shadow-2xl">
-
-						<div class="text-2xl text-white/95 drop-shadow mb-8 font-semibold">Luxury Golden Selection</div>
-						<div class="space-y-3">
-							<a href="./products.html">
-								<button
-									class="w-full bg-gradient-to-r from-yellow-500 to-amber-500 text-white font-bold py-5 px-10 rounded-full hover:from-yellow-600 hover:to-amber-600 transition-all duration-300 shadow-xl transform hover:scale-105 hover:shadow-2xl">
-									Golden Collection
-								</button>
-							</a>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-		<!-- Navigation Dots - Hidden on Mobile -->
-		<div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 justify-center space-x-4 z-40 hidden md:flex">
-			<button
-				class="dot w-5 h-5 bg-white rounded-full transition-all duration-300 shadow-xl border-2 border-white/50"
-				data-slide="0"></button>
-			<button
-				class="dot w-5 h-5 bg-white/40 rounded-full hover:bg-white/70 transition-all duration-300 shadow-xl border-2 border-white/30"
-				data-slide="1"></button>
-			<button
-				class="dot w-5 h-5 bg-white/40 rounded-full hover:bg-white/70 transition-all duration-300 shadow-xl border-2 border-white/30"
-				data-slide="2"></button>
-			<button
-				class="dot w-5 h-5 bg-white/40 rounded-full hover:bg-white/70 transition-all duration-300 shadow-xl border-2 border-white/30"
-				data-slide="3"></button>
-			<button
-				class="dot w-5 h-5 bg-white/40 rounded-full hover:bg-white/70 transition-all duration-300 shadow-xl border-2 border-white/30"
-				data-slide="4"></button>
-		</div>
-
-
 	</div>
 
-	<script>
-		let currentSlide = 0;
-		const totalSlides = 5;
-		const slides = document.querySelectorAll('.slide-image');
-		const dots = document.querySelectorAll('.dot');
-
-		function showSlide(slideIndex) {
-			slides.forEach((slide, index) => {
-				slide.style.opacity = index === slideIndex ? '1' : '0';
-				slide.style.transform = index === slideIndex ? 'translateX(0)' : 'translateX(100px)';
-			});
-
-			dots.forEach((dot, index) => {
-				if (index === slideIndex) {
-					dot.classList.remove('bg-white/40');
-					dot.classList.add('bg-white');
-				} else {
-					dot.classList.remove('bg-white');
-					dot.classList.add('bg-white/40');
-				}
-			});
-
-			currentSlide = slideIndex;
-		}
-
-		function nextSlide() {
-			const next = (currentSlide + 1) % totalSlides;
-			showSlide(next);
-		}
-
-		function prevSlide() {
-			const prev = (currentSlide - 1 + totalSlides) % totalSlides;
-			showSlide(prev);
-		}
-
-		// Dot navigation
-		dots.forEach((dot, index) => {
-			dot.addEventListener('click', () => showSlide(index));
-		});
-
-		// Arrow navigation - Removed
-		// document.getElementById('nextBtn').addEventListener('click', nextSlide);
-		// document.getElementById('prevBtn').addEventListener('click', prevSlide);
-
-		// Auto-advance slides
-		setInterval(nextSlide, 5000);
-
-		// Keyboard navigation - Removed
-		// document.addEventListener('keydown', (e) => {
-		//     if (e.key === 'ArrowLeft') prevSlide();
-		//     if (e.key === 'ArrowRight') nextSlide();
-		// });
-	</script>
 
 	<style>
-		@keyframes float {
-
-			0%,
-			100% {
-				transform: translateY(0px);
-			}
-
-			50% {
-				transform: translateY(-20px);
-			}
-		}
-
-		@keyframes pulse-glow {
-
-			0%,
-			100% {
-				box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
-			}
-
-			50% {
-				box-shadow: 0 0 40px rgba(255, 255, 255, 0.6);
-			}
-		}
-
-		@keyframes slideIn {
-			0% {
-				transform: translateX(100px);
+		@keyframes fade-in-up {
+			from {
 				opacity: 0;
+				transform: translateY(30px);
 			}
 
-			100% {
+			to {
+				opacity: 1;
+				transform: translateY(0);
+			}
+		}
+
+		@keyframes slide-in-left {
+			from {
+				opacity: 0;
+				transform: translateX(-50px);
+			}
+
+			to {
+				opacity: 1;
 				transform: translateX(0);
+			}
+		}
+
+		@keyframes slide-in-right {
+			from {
+				opacity: 0;
+				transform: translateX(50px);
+			}
+
+			to {
+				opacity: 1;
+				transform: translateX(0);
+			}
+		}
+
+		@keyframes expand {
+			from {
+				width: 0;
+			}
+
+			to {
+				width: 6rem;
+			}
+		}
+
+		@keyframes float-1 {
+
+			0%,
+			100% {
+				transform: translate(20vw, 20vh) scale(1);
+			}
+
+			50% {
+				transform: translate(25vw, 15vh) scale(1.2);
+			}
+		}
+
+		@keyframes float-2 {
+
+			0%,
+			100% {
+				transform: translate(80vw, 30vh) scale(1);
+			}
+
+			50% {
+				transform: translate(75vw, 25vh) scale(1.5);
+			}
+		}
+
+		@keyframes float-3 {
+
+			0%,
+			100% {
+				transform: translate(60vw, 70vh) scale(1);
+			}
+
+			50% {
+				transform: translate(65vw, 75vh) scale(0.8);
+			}
+		}
+
+		@keyframes float-4 {
+
+			0%,
+			100% {
+				transform: translate(10vw, 60vh) scale(1);
+			}
+
+			50% {
+				transform: translate(15vw, 55vh) scale(1.3);
+			}
+		}
+
+		@keyframes float-5 {
+
+			0%,
+			100% {
+				transform: translate(90vw, 80vh) scale(1);
+			}
+
+			50% {
+				transform: translate(85vw, 85vh) scale(1.1);
+			}
+		}
+
+		@keyframes scroll-indicator {
+
+			0%,
+			100% {
+				transform: translateY(0);
 				opacity: 1;
 			}
+
+			50% {
+				transform: translateY(8px);
+				opacity: 0.3;
+			}
 		}
 
-		.float-animation {
-			animation: float 3s ease-in-out infinite;
+		.animate-fade-in-up {
+			animation: fade-in-up 0.8s ease-out forwards;
 		}
 
-		.pulse-glow {
-			animation: pulse-glow 2s ease-in-out infinite;
+		.animate-slide-in-left {
+			animation: slide-in-left 1s ease-out forwards 0.2s;
+			opacity: 0;
 		}
 
-		.slide-in {
-			animation: slideIn 0.8s ease-out;
+		.animate-slide-in-right {
+			animation: slide-in-right 1s ease-out forwards 0.4s;
+			opacity: 0;
 		}
 
+		.animate-expand {
+			animation: expand 1s ease-out forwards 0.8s;
+			width: 0;
+		}
 
+		.animate-fade-in-delayed {
+			animation: fade-in-up 0.8s ease-out forwards 0.6s;
+			opacity: 0;
+		}
 
-		.glass-effect {
-			backdrop-filter: blur(20px);
-			background: rgba(255, 255, 255, 0.15);
-			border: 1px solid rgba(255, 255, 255, 0.2);
+		.animate-slide-up-delayed {
+			animation: fade-in-up 0.8s ease-out forwards 1s;
+			opacity: 0;
+		}
+
+		.animate-fade-in-staggered {
+			animation: fade-in-up 0.8s ease-out forwards 1.2s;
+			opacity: 0;
+		}
+
+		.animate-float-1 {
+			animation: float-1 8s ease-in-out infinite;
+		}
+
+		.animate-float-2 {
+			animation: float-2 12s ease-in-out infinite;
+		}
+
+		.animate-float-3 {
+			animation: float-3 10s ease-in-out infinite;
+		}
+
+		.animate-float-4 {
+			animation: float-4 14s ease-in-out infinite;
+		}
+
+		.animate-float-5 {
+			animation: float-5 9s ease-in-out infinite;
+		}
+
+		.animate-scroll-indicator {
+			animation: scroll-indicator 2s ease-in-out infinite;
+		}
+
+		.shadow-3xl {
+			box-shadow: 0 35px 60px -12px rgba(0, 0, 0, 0.25);
 		}
 	</style>
 
+	<script>
+		// Interactive scroll indicator
+		function scrollToNext() {
+			window.scrollTo({
+				top: window.innerHeight,
+				behavior: 'smooth'
+			});
+		}
+
+		// Parallax effect on scroll
+		window.addEventListener('scroll', () => {
+			const scrolled = window.pageYOffset;
+			const parallax = document.querySelector('.parallax-slow');
+			if (parallax) {
+				const speed = scrolled * 0.5;
+				parallax.style.transform = `translateY(${speed}px)`;
+			}
+		});
+
+		// Interactive particle movement on mouse move
+		document.addEventListener('mousemove', (e) => {
+			const particles = document.querySelectorAll('.floating-particle');
+			const mouseX = e.clientX / window.innerWidth;
+			const mouseY = e.clientY / window.innerHeight;
+
+			particles.forEach((particle, index) => {
+				const speed = (index + 1) * 0.02;
+				const x = mouseX * speed * 50;
+				const y = mouseY * speed * 50;
+
+				particle.style.transform += ` translate(${x}px, ${y}px)`;
+			});
+		});
+
+		// Interactive feature cards entrance animation
+		const observerOptions = {
+			threshold: 0.1,
+			rootMargin: '0px 0px -50px 0px'
+		};
+
+		const observer = new IntersectionObserver((entries) => {
+			entries.forEach((entry, index) => {
+				if (entry.isIntersecting) {
+					setTimeout(() => {
+						entry.target.classList.add('animate-fade-in-up');
+					}, index * 200);
+				}
+			});
+		}, observerOptions);
+
+		// Observe feature cards
+		document.addEventListener('DOMContentLoaded', () => {
+			const featureCards = document.querySelectorAll('.group');
+			featureCards.forEach(card => {
+				observer.observe(card);
+			});
+		});
+
+		// Dynamic typing effect for the main heading (optional enhancement)
+		function typeWriter(element, text, speed = 100) {
+			let i = 0;
+			element.innerHTML = '';
+
+			function type() {
+				if (i < text.length) {
+					element.innerHTML += text.charAt(i);
+					i++;
+					setTimeout(type, speed);
+				}
+			}
+			type();
+		}
+
+		// Add subtle shake animation on button hover
+		document.querySelectorAll('button').forEach(button => {
+			button.addEventListener('mouseenter', () => {
+				button.style.animation = 'shake 0.5s ease-in-out';
+			});
+
+			button.addEventListener('animationend', () => {
+				button.style.animation = '';
+			});
+		});
+
+		// Add shake keyframes
+		const style = document.createElement('style');
+		style.textContent = `
+			@keyframes shake {
+				0%, 100% { transform: translateX(0); }
+				25% { transform: translateX(-2px); }
+				75% { transform: translateX(2px); }
+			}
+		`;
+		document.head.appendChild(style);
+	</script>
+
 	<!-- Section Header -->
-	<section class="w-full py-6 px-4 bg-white overflow-hidden">
+	<section class="w-full py-6 px-4 mx-auto max-w-7xl bg-white overflow-hidden">
 		<div class="flex justify-between items-center mb-6 px-1">
 			<div>
 				<h2 class="text-xl sm:text-2xl font-bold text-gray-800 mb-1">Products</h2>
