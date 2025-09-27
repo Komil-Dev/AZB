@@ -46,49 +46,49 @@
 
 <body class="bg-white text-white touch-action: none; user-select:none">
 
-	<!-- Header -->
-	<!-- Header -->
-	<header
-		class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-xl border-b border-gray-200/50 transition-all duration-300 ease-in-out z-50"
-		id="mainHeader">
-		<div class="container mx-auto px-6 py-3 flex items-center justify-between h-16 max-w-7xl">
+	<header class="fixed top-0 left-0 w-full bg-white shadow-sm z-40 h-[72px]" id="mainHeader">
+		<div class="container mx-auto px-6 py-4 flex items-center justify-between h-full max-w-7xl">
 			<!-- Logo -->
-			<a href="./index.html" class="flex items-center space-x-3 group">
+			<a href="./index.html" class="flex items-center space-x-2">
 
-				<span
-					class="font-semibold text-xl text-gray-900 tracking-tight group-hover:text-emerald-600 transition-colors duration-300">Abdushukur
-					Zamin Baraka</span>
+				<span class="font-bold text-xl text-emerald-700">Abdushukur Zamin Baraka</span>
 			</a>
 
-			<!-- Desktop Navigation -->
-			<nav class="hidden lg:flex items-center space-x-1 bg-gray-50/80 rounded-full px-2 py-1.5 backdrop-blur-sm">
+			<!-- Center Navigation -->
+			<nav class="hidden lg:flex items-center bg-gray-50 rounded-full px-2 py-1">
 				<a href="./index.html"
-					class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-emerald-600 hover:bg-white rounded-full transition-all duration-200 relative overflow-hidden group">
-					<span class="relative z-10">Home</span>
-					<div
-						class="absolute inset-0 bg-gradient-to-r from-emerald-50 to-emerald-100 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
-					</div>
+					class="flex items-center px-4 py-2 text-sm font-medium text-emerald-700 hover:text-gray-900 hover:bg-white rounded-full transition-all duration-200">
+					<svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+							d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6">
+						</path>
+					</svg>
+					Home
 				</a>
 				<a href="./products.html"
-					class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-emerald-600 hover:bg-white rounded-full transition-all duration-200 relative overflow-hidden group">
-					<span class="relative z-10">Products</span>
-					<div
-						class="absolute inset-0 bg-gradient-to-r from-emerald-50 to-emerald-100 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
-					</div>
+					class="flex items-center px-4 py-2 text-sm font-medium text-emerald-700 hover:text-gray-900 hover:bg-white rounded-full transition-all duration-200">
+					<svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+							d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+					</svg>
+					Products
 				</a>
 				<a href="./aboutus.html"
-					class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-emerald-600 hover:bg-white rounded-full transition-all duration-200 relative overflow-hidden group">
-					<span class="relative z-10">About Us</span>
-					<div
-						class="absolute inset-0 bg-gradient-to-r from-emerald-50 to-emerald-100 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
-					</div>
+					class="flex items-center px-4 py-2 text-sm font-medium text-gray-600 hover:text-gray-900 hover:bg-white rounded-full transition-all duration-200">
+					<svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+							d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+					</svg>
+					About
 				</a>
 				<a href="./contact.html"
-					class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-emerald-600 hover:bg-white rounded-full transition-all duration-200 relative overflow-hidden group">
-					<span class="relative z-10">Contact</span>
-					<div
-						class="absolute inset-0 bg-gradient-to-r from-emerald-50 to-emerald-100 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
-					</div>
+					class="flex items-center px-4 py-2 text-sm font-medium text-gray-600 hover:text-gray-900 hover:bg-white rounded-full transition-all duration-200">
+					<svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+							d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+						</path>
+					</svg>
+					Contact
 				</a>
 			</nav>
 
@@ -96,10 +96,9 @@
 			<div class="flex items-center space-x-4">
 				<a href="./contact.html">
 					<button
-						class="hidden lg:flex items-center px-6 py-2.5 bg-gradient-to-r from-emerald-600 to-emerald-700 text-white rounded-full font-medium text-sm transition-all duration-300 hover:from-emerald-700 hover:to-emerald-800 shadow-lg hover:shadow-xl hover:scale-105 group">
+						class="hidden lg:flex items-center px-6 py-2.5 bg-green-700 text-white rounded-full font-semibold text-sm transition-all duration-200">
 						<span>Order Now</span>
-						<svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform duration-300"
-							fill="none" stroke="currentColor" viewBox="0 0 24 24">
+						<svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
 								d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
 						</svg>
@@ -107,9 +106,8 @@
 				</a>
 
 				<!-- Mobile Menu Button -->
-				<button id="menuButton" class="lg:hidden p-2.5 rounded-xl hover:bg-gray-100 transition-colors group">
-					<svg class="w-6 h-6 text-gray-700 group-hover:text-emerald-600 transition-colors" fill="none"
-						stroke="currentColor" viewBox="0 0 24 24">
+				<button id="menuButton" class="lg:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors">
+					<svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
 							d="M4 6h16M4 12h16M4 18h16"></path>
 					</svg>
@@ -119,52 +117,183 @@
 
 		<!-- Mobile Menu -->
 		<div id="mobileMenu"
-			class="fixed inset-0 bg-white/95 backdrop-blur-xl transform translate-x-full transition-transform duration-500 ease-out lg:hidden z-50">
+			class="fixed inset-0 bg-white transform translate-x-full transition-transform duration-500 ease-in-out lg:hidden z-50">
 			<div class="flex flex-col h-full">
-				<!-- Mobile Header -->
-				<div class="flex items-center justify-between p-6 border-b border-gray-100">
-					<span class="font-semibold text-xl text-gray-900">Menu</span>
-					<button id="closeButton" class="p-2.5 rounded-xl hover:bg-gray-100 transition-colors group">
-						<svg class="w-6 h-6 text-gray-700 group-hover:text-emerald-600 transition-colors" fill="none"
+				<!-- Header Section -->
+				<div class="flex items-center justify-between p-6 border-gray-100 bg-white">
+					<div class="flex items-center space-x-3 animate-fade-in">
+						<span class="font-bold text-2xl text-gray-700 tracking-wide">Abdushukur Zamin Baraka</span>
+					</div>
+					<button id="closeButton"
+						class="p-3 rounded-full hover:bg-gray-100 active:bg-gray-200 transition-all duration-200 group">
+						<svg class="w-6 h-6 text-gray-600 group-hover:text-gray-800 transition-colors" fill="none"
 							stroke="currentColor" viewBox="0 0 24 24">
-							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
 								d="M6 18L18 6M6 6l12 12"></path>
 						</svg>
 					</button>
 				</div>
 
-				<!-- Mobile Navigation -->
-				<nav class="flex-1 p-6 space-y-2">
+				<!-- Navigation Links -->
+				<nav class="flex-1 flex flex-col justify-center space-y-3 px-6 py-8">
 					<a href="./index.html"
-						class="block py-4 px-4 text-lg font-medium text-gray-800 hover:text-emerald-600 hover:bg-emerald-50 rounded-xl transition-all duration-200">
-						Home
+						class="group relative text-left py-5 px-6 text-lg font-medium text-gray-800 transition-all duration-300 rounded-xl  transform  border border-transparet flex items-center space-x-4">
+						<svg class="w-6 h-6 text-green-600  transition-colors" fill="none" stroke="currentColor"
+							viewBox="0 0 24 24">
+							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+								d="M3 12h18m-9 4.5V19.5m0-15v3m0 12V15m-4.5-3H21m-18 0h3.75" />
+							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+								d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+						</svg>
+						<span class="relative z-10">Home</span>
+						<div
+							class="absolute inset-0 bg-gradient-to-r from-green-50 to-emerald-50 rounded-xl opacity-0  transition-opacity duration-300">
+						</div>
 					</a>
 					<a href="./products.html"
-						class="block py-4 px-4 text-lg font-medium text-gray-800 hover:text-emerald-600 hover:bg-emerald-50 rounded-xl transition-all duration-200">
-						Products
+						class="group relative text-left py-5 px-6 text-lg font-medium text-gray-800 transition-all duration-300 rounded-xl  transform  border border-transparet  flex items-center space-x-4">
+						<svg class="w-6 h-6 text-green-600  transition-colors" fill="none" stroke="currentColor"
+							viewBox="0 0 24 24">
+							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+								d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M9 21V9a2 2 0 012-2h2a2 2 0 012 2v12" />
+						</svg>
+						<span class="relative z-10">Products</span>
+						<div
+							class="absolute inset-0 bg-gradient-to-r from-green-50 to-emerald-50 rounded-xl opacity-0 transition-opacity duration-300">
+						</div>
 					</a>
 					<a href="./aboutus.html"
-						class="block py-4 px-4 text-lg font-medium text-gray-800 hover:text-emerald-600 hover:bg-emerald-50 rounded-xl transition-all duration-200">
-						About Us
+						class="group relative text-left py-5 px-6 text-lg font-medium text-gray-800 transition-all duration-300 rounded-xl  transform  border border-transparet  flex items-center space-x-4">
+						<svg class="w-6 h-6 text-green-600  transition-colors" fill="none" stroke="currentColor"
+							viewBox="0 0 24 24">
+							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+								d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+						</svg>
+						<span class="relative z-10">About Us</span>
+						<div
+							class="absolute inset-0 bg-gradient-to-r from-green-50 to-emerald-50 rounded-xl opacity-0  transition-opacity duration-300">
+						</div>
 					</a>
 					<a href="./contact.html"
-						class="block py-4 px-4 text-lg font-medium text-gray-800 hover:text-emerald-600 hover:bg-emerald-50 rounded-xl transition-all duration-200">
-						Contact
+						class="group relative text-left py-5 px-6 text-lg font-medium text-gray-800 transition-all duration-300 rounded-xl transform  border border-transparet flex items-center space-x-4">
+						<svg class="w-6 h-6 text-green-600 transition-colors" fill="none" stroke="currentColor"
+							viewBox="0 0 24 24">
+							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+								d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+						</svg>
+						<span class="relative z-10">Contact</span>
+						<div
+							class="absolute inset-0 bg-gradient-to-r from-green-50 to-emerald-50 rounded-xl opacity-0  transition-opacity duration-300">
+						</div>
 					</a>
 				</nav>
 
-				<!-- Mobile CTA -->
-				<div class="p-6 border-t border-gray-100">
-					<a href="./contact.html">
-						<button
-							class="w-full bg-gradient-to-r from-emerald-600 to-emerald-700 text-white font-medium py-4 rounded-xl hover:from-emerald-700 hover:to-emerald-800 transition-all duration-300 shadow-lg">
-							Order Now
-						</button>
-					</a>
+				<!-- Social Media Footer -->
+				<div class="p-6 border-t border-gray-100 bg-gray-50">
+					<div class="text-center mb-4">
+						<p class="text-sm text-gray-600 font-medium">Follow Us</p>
+					</div>
+					<div class="flex justify-center space-x-4">
+						<a href="https://t.me/AZB710" target="_blank" rel="noopener noreferrer" aria-label="Telegram"
+							class="group w-12 h-12 bg-white hover:bg-green-600 rounded-2xl flex items-center justify-center transition-all duration-300 shadow-md hover:shadow-xl transform hover:scale-110 hover:-translate-y-1 border border-gray-200">
+							<svg class="w-5 h-5 text-green-600 group-hover:text-white transition-colors"
+								fill="currentColor" viewBox="0 0 24 24">
+								<path
+									d="M9.95 16.568l-.401 5.334c.574 0 .823-.247 1.129-.543l2.7-2.579 5.591 4.106c1.026.568 1.76.27 2.032-.951l3.678-17.26c.372-1.752-.654-2.43-1.684-2.008L1.39 9.73c-1.723.673-1.703 1.637-.295 2.07l5.706 1.783 13.241-8.343c.623-.388 1.19-.173.723.215L9.95 16.568z" />
+							</svg>
+						</a>
+						<a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer"
+							aria-label="WhatsApp"
+							class="group w-12 h-12 bg-white hover:bg-green-600 rounded-2xl flex items-center justify-center transition-all duration-300 shadow-md hover:shadow-xl transform hover:scale-110 hover:-translate-y-1 border border-gray-200">
+							<svg class="w-5 h-5 text-green-600 group-hover:text-white transition-colors"
+								fill="currentColor" viewBox="0 0 32 32">
+								<path
+									d="M16.002 2.667c-7.334 0-13.333 6-13.333 13.333 0 2.354.616 4.666 1.786 6.713L2.667 29.333l6.794-1.758a13.22 13.22 0 006.54 1.76c7.333 0 13.333-6 13.333-13.333 0-7.333-6-13.335-13.332-13.335zm0 24a10.67 10.67 0 01-5.438-1.487l-.392-.232-4.03 1.04 1.078-3.92-.256-.402A10.627 10.627 0 015.333 16c0-5.887 4.781-10.667 10.668-10.667s10.667 4.78 10.667 10.667c0 5.886-4.78 10.667-10.666 10.667zm5.75-7.813c-.314-.157-1.86-.915-2.148-1.02-.288-.106-.498-.157-.707.156s-.81 1.02-.993 1.228c-.182.208-.364.236-.678.079-.314-.158-1.326-.488-2.526-1.556-.933-.832-1.56-1.856-1.744-2.17-.182-.313-.02-.482.137-.638.142-.142.313-.367.47-.55.156-.183.208-.314.314-.523.106-.208.053-.393-.026-.55-.078-.157-.707-1.707-.97-2.34-.255-.61-.515-.528-.707-.537l-.601-.01a1.167 1.167 0 00-.849.396c-.288.314-1.1 1.073-1.1 2.615 0 1.541 1.126 3.033 1.282 3.241.157.209 2.221 3.393 5.383 4.757.752.325 1.339.519 1.796.664.754.24 1.44.206 1.982.125.605-.09 1.86-.76 2.123-1.493.262-.732.262-1.36.183-1.493-.079-.132-.288-.209-.602-.366z" />
+							</svg>
+						</a>
+						<a href="https://wechat.com/Abdushukur_278" target="_blank" rel="noopener noreferrer"
+							aria-label="WeChat"
+							class="group w-12 h-12 bg-white hover:bg-green-500 rounded-full flex items-center justify-center transition-all duration-300 shadow-md hover:shadow-xl transform hover:scale-110 hover:-translate-y-1 border border-gray-200">
+							<svg class="w-6 h-6 text-green-500 group-hover:text-white transition-colors"
+								fill="currentColor" viewBox="0 0 24 24">
+								<path
+									d="M8.5 6c-2.8 0-5 1.9-5 4.2 0 1.4.8 2.7 2 3.4l-.5 1.5 1.7-.9c.6.1 1.2.2 1.8.2.2 0 .4 0 .6-.1-.1-.4-.2-.8-.2-1.3 0-2.4 2.2-4.3 5-4.3.3 0 .6 0 .9.1C13.4 7.2 11.2 6 8.5 6zm-2.3 2.5c.4 0 .7.3.7.7s-.3.7-.7.7-.7-.3-.7-.7.3-.7.7-.7zm4.6 0c.4 0 .7.3.7.7s-.3.7-.7.7-.7-.3-.7-.7.3-.7.7-.7z" />
+								<path
+									d="M15.5 11c-2.5 0-4.5 1.6-4.5 3.5s2 3.5 4.5 3.5c.5 0 1-.1 1.4-.2l1.4.8-.4-1.2c1-.6 1.6-1.6 1.6-2.9 0-1.9-2-3.5-4.5-3.5zm-1.8 2.2c.3 0 .5.2.5.5s-.2.5-.5.5-.5-.2-.5-.5.2-.5.5-.5zm3.6 0c.3 0 .5.2.5.5s-.2.5-.5.5-.5-.2-.5-.5.2-.5.5-.5z" />
+							</svg>
+						</a>
+
+
+					</div>
 				</div>
 			</div>
 		</div>
+
+
+		<style>
+			@keyframes fade-in {
+				from {
+					opacity: 0;
+					transform: translateY(-20px);
+				}
+
+				to {
+					opacity: 1;
+					transform: translateY(0);
+				}
+			}
+
+			.animate-fade-in {
+				animation: fade-in 0.6s ease-out;
+			}
+		</style>
+		</div>
 	</header>
+
+	<!-- Hero Section -->
+
+	<script>
+		// Header scroll effect
+		const header = document.getElementById('mainHeader');
+		const menuButton = document.getElementById('menuButton');
+		const mobileMenu = document.getElementById('mobileMenu');
+		const closeButton = document.getElementById('closeButton');
+
+		// Mobile menu toggle
+		menuButton.addEventListener('click', () => {
+			mobileMenu.classList.remove('translate-x-full');
+			document.body.style.overflow = 'hidden';
+		});
+
+		closeButton.addEventListener('click', () => {
+			mobileMenu.classList.add('translate-x-full');
+			document.body.style.overflow = 'auto';
+		});
+
+		// Close menu when clicking outside
+		document.addEventListener('click', (e) => {
+			if (!mobileMenu.classList.contains('translate-x-full') &&
+				!mobileMenu.contains(e.target) &&
+				!menuButton.contains(e.target)) {
+				mobileMenu.classList.add('translate-x-full');
+				document.body.style.overflow = 'auto';
+			}
+		});
+
+		// Smooth scroll for anchor links
+		document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+			anchor.addEventListener('click', function (e) {
+				e.preventDefault();
+				const target = document.querySelector(this.getAttribute('href'));
+				if (target) {
+					target.scrollIntoView({
+						behavior: 'smooth',
+						block: 'start'
+					});
+				}
+			});
+		});
+	</script>
 
 	<!-- Hero Section -->
 	<div class="relative w-full min-h-screen overflow-hidden">
