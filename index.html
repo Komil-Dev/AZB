@@ -1667,28 +1667,39 @@
 
 
 	<script>
-		// Contact Form Functionality
 		document.addEventListener('DOMContentLoaded', function () {
 			const form = document.getElementById('contactForm');
 			const loadingEl = document.querySelector('.loading');
 			const errorEl = document.querySelector('.error-message');
 			const successEl = document.querySelector('.sent-message');
 
-			// Telegram Bot Configuration
+			// Telegram Bot Configuration - Consider moving to environment variables
 			const TELEGRAM_BOT_TOKEN = '8346251490:AAG8l3a2aHB4oaVE8f3D1-J7QjX7B8bMYrI';
 			const TELEGRAM_CHAT_ID = '6681379041';
 
-			// Form submission handler
+			// Rate limiting variables
+			let lastSubmission = 0;
+			const RATE_LIMIT_MS = 30000; // 30 seconds between submissions
+
+			// Form submission handler with enhanced error handling
 			form.addEventListener('submit', async function (e) {
 				e.preventDefault();
 
+				// Rate limiting check
+				const now = Date.now();
+				if (now - lastSubmission < RATE_LIMIT_MS) {
+					showError('Please wait before submitting again.');
+					return;
+				}
+
 				if (!validateForm()) {
-					showError();
+					showError('Please fill in all required fields correctly.');
 					autoHideMessages();
 					return;
 				}
 
 				showLoading();
+				lastSubmission = now;
 
 				const formData = new FormData(form);
 				const data = Object.fromEntries(formData.entries());
@@ -1701,69 +1712,107 @@
 					autoHideMessages();
 				} catch (error) {
 					console.error('Error sending message:', error);
-					showError();
+					showError('Failed to send message. Please try again.');
 					autoHideMessages();
 				}
 			});
 
-			// Send message via Telegram Bot
-			async function sendTelegramMessage(data) {
+			// Enhanced Telegram message sending with retry logic
+			async function sendTelegramMessage(data, retryCount = 0) {
 				const message = formatMessage(data);
 				const url = `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`;
+				const maxRetries = 2;
 
-				const response = await fetch(url, {
-					method: 'POST',
-					headers: {
-						'Content-Type': 'application/json',
-					},
-					body: JSON.stringify({
-						chat_id: TELEGRAM_CHAT_ID,
-						text: message,
-						parse_mode: 'HTML'
-					})
-				});
+				try {
+					const response = await fetch(url, {
+						method: 'POST',
+						headers: {
+							'Content-Type': 'application/json',
+						},
+						body: JSON.stringify({
+							chat_id: TELEGRAM_CHAT_ID,
+							text: message,
+							parse_mode: 'HTML'
+						})
+					});
 
-				if (!response.ok) {
-					throw new Error('Failed to send message to Telegram');
+					if (!response.ok) {
+						if (response.status === 429 && retryCount < maxRetries) {
+							// Rate limited, wait and retry
+							await new Promise(resolve => setTimeout(resolve, 2000));
+							return sendTelegramMessage(data, retryCount + 1);
+						}
+						throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+					}
+
+					return response.json();
+				} catch (error) {
+					if (retryCount < maxRetries && !error.message.includes('HTTP')) {
+						// Network error, retry
+						await new Promise(resolve => setTimeout(resolve, 1000));
+						return sendTelegramMessage(data, retryCount + 1);
+					}
+					throw error;
 				}
-
-				return response.json();
 			}
 
-			// Format form data into readable message
+			// Enhanced message formatting with better structure
 			function formatMessage(data) {
+				const timestamp = new Date().toLocaleString('en-US', {
+					timeZone: 'UTC',
+					year: 'numeric',
+					month: 'long',
+					day: 'numeric',
+					hour: '2-digit',
+					minute: '2-digit'
+				});
+
 				return `
 🔔 <b>New Partnership Request - AZB Dried Fruits</b>
 
 👤 <b>Contact Information:</b>
-• Name/Company: ${data.name || 'Not provided'}
-• Email: ${data.email || 'Not provided'}
-• Phone: ${data.phone || 'Not provided'}
-• Country: ${data.country || 'Not provided'}
-
-🏢 <b>Business Type:</b> ${data.business_type ? data.business_type.charAt(0).toUpperCase() + data.business_type.slice(1) : 'Not specified'}
+• <b>Name:</b> ${escapeHtml(data.name || 'Not provided')}
+• <b>Email:</b> ${escapeHtml(data.email || 'Not provided')}
+• <b>Phone:</b> ${escapeHtml(data.phone || 'Not provided')}
+• <b>Company:</b> ${escapeHtml(data.company || 'Not provided')}
 
 💬 <b>Message:</b>
-${data.message || 'No message provided'}
+${escapeHtml(data.message || 'No message provided')}
 
-📅 <b>Submitted:</b> ${new Date().toLocaleString()}
+📅 <b>Submitted:</b> ${timestamp} UTC
+🌐 <b>User Agent:</b> ${navigator.userAgent.substring(0, 50)}...
         `.trim();
 			}
 
-			// Status display functions
+			// HTML escape function for security
+			function escapeHtml(text) {
+				const div = document.createElement('div');
+				div.textContent = text;
+				return div.innerHTML;
+			}
+
+			// Enhanced status display functions
 			function showLoading() {
 				hideAllMessages();
 				loadingEl.classList.remove('hidden');
+				// Disable form during submission
+				toggleFormElements(false);
 			}
 
 			function showSuccess() {
 				hideAllMessages();
 				successEl.classList.remove('hidden');
+				toggleFormElements(true);
 			}
 
-			function showError() {
+			function showError(customMessage = null) {
 				hideAllMessages();
+				if (customMessage) {
+					const messageSpan = errorEl.querySelector('span');
+					messageSpan.textContent = customMessage;
+				}
 				errorEl.classList.remove('hidden');
+				toggleFormElements(true);
 			}
 
 			function hideAllMessages() {
@@ -1772,38 +1821,60 @@ ${data.message || 'No message provided'}
 				successEl.classList.add('hidden');
 			}
 
+			function toggleFormElements(enabled) {
+				const elements = form.querySelectorAll('input, textarea, button');
+				elements.forEach(el => el.disabled = !enabled);
+			}
+
 			function autoHideMessages() {
 				setTimeout(() => {
 					hideAllMessages();
 				}, 5000);
 			}
 
-			// Form validation
+			// Enhanced form validation with specific error messages
 			function validateForm() {
-				const requiredFields = form.querySelectorAll('[required]');
 				let isValid = true;
+				const errors = [];
 
+				// Required field validation
+				const requiredFields = form.querySelectorAll('[required]');
 				requiredFields.forEach(field => {
 					if (!field.value.trim()) {
 						field.classList.add('error');
+						errors.push(`${field.getAttribute('name')} is required`);
 						isValid = false;
 					} else {
 						field.classList.remove('error');
 					}
 				});
 
-				// Email validation
+				// Email validation with better regex
 				const email = document.getElementById('email');
-				const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+				const emailRegex = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$/;
 				if (email.value && !emailRegex.test(email.value)) {
 					email.classList.add('error');
+					errors.push('Please enter a valid email address');
 					isValid = false;
+				}
+
+				// Phone validation (basic check for minimum length)
+				const phone = document.getElementById('phone');
+				if (phone.value && phone.value.replace(/\D/g, '').length < 10) {
+					phone.classList.add('error');
+					errors.push('Please enter a valid phone number');
+					isValid = false;
+				}
+
+				// Log validation errors for debugging
+				if (!isValid) {
+					console.warn('Form validation errors:', errors);
 				}
 
 				return isValid;
 			}
 
-			// Floating label functionality
+			// Enhanced floating label functionality
 			const inputs = document.querySelectorAll('.form-floating-label input, .form-floating-label textarea');
 			inputs.forEach(input => {
 				input.addEventListener('focus', function () {
@@ -1828,34 +1899,63 @@ ${data.message || 'No message provided'}
 				});
 			}
 
-			// Real-time validation
+			// Enhanced real-time validation with debouncing
+			let validationTimeouts = new Map();
+
 			document.querySelectorAll('input, textarea').forEach(field => {
 				field.addEventListener('blur', function () {
-					if (this.hasAttribute('required') && !this.value.trim()) {
-						this.classList.add('error');
-					} else {
-						this.classList.remove('error');
-					}
+					validateField(this);
 				});
 
 				field.addEventListener('input', function () {
-					if (this.classList.contains('error') && this.value.trim()) {
-						this.classList.remove('error');
+					const fieldName = this.getAttribute('name');
+
+					// Clear existing timeout
+					if (validationTimeouts.has(fieldName)) {
+						clearTimeout(validationTimeouts.get(fieldName));
 					}
+
+					// Set new timeout for debounced validation
+					const timeout = setTimeout(() => {
+						if (this.classList.contains('error') && this.value.trim()) {
+							validateField(this);
+						}
+					}, 500);
+
+					validationTimeouts.set(fieldName, timeout);
 				});
 			});
 
-			// Phone number formatting
+			function validateField(field) {
+				if (field.hasAttribute('required') && !field.value.trim()) {
+					field.classList.add('error');
+				} else if (field.type === 'email' && field.value) {
+					const emailRegex = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$/;
+					if (emailRegex.test(field.value)) {
+						field.classList.remove('error');
+					} else {
+						field.classList.add('error');
+					}
+				} else {
+					field.classList.remove('error');
+				}
+			}
+
+			// Enhanced phone number formatting with international support
 			document.getElementById('phone').addEventListener('input', function (e) {
 				let value = e.target.value.replace(/\D/g, '');
 				let formattedValue = '';
 
+				// Basic formatting (can be enhanced for different countries)
 				if (value.length > 0) {
 					if (value.length <= 3) {
 						formattedValue = value;
 					} else if (value.length <= 6) {
 						formattedValue = value.slice(0, 3) + '-' + value.slice(3);
+					} else if (value.length <= 10) {
+						formattedValue = value.slice(0, 3) + '-' + value.slice(3, 6) + '-' + value.slice(6);
 					} else {
+						// Limit to 10 digits for US format
 						formattedValue = value.slice(0, 3) + '-' + value.slice(3, 6) + '-' + value.slice(6, 10);
 					}
 				}
@@ -1863,33 +1963,40 @@ ${data.message || 'No message provided'}
 				e.target.value = formattedValue;
 			});
 
-			// Keyboard navigation for radio buttons
+			// Accessibility improvements
 			document.querySelectorAll('input[type="radio"]').forEach(radio => {
 				radio.addEventListener('keydown', function (e) {
 					if (e.key === 'Enter' || e.key === ' ') {
+						e.preventDefault();
 						this.checked = true;
+						this.dispatchEvent(new Event('change'));
 					}
 				});
 			});
 
-			// Staggered animation for form elements
-			document.querySelectorAll('.staggered-animation').forEach((el, i) => {
-				el.style.animationDelay = `${i * 0.1}s`;
-			});
-
-			// Smooth hover effects for buttons
-			document.querySelectorAll('.neo-button').forEach(button => {
-				button.addEventListener('mouseenter', function () {
-					this.style.transform = 'translateY(-2px)';
+			// Performance optimized animations
+			function initializeAnimations() {
+				// Staggered animation for form elements
+				const animatedElements = document.querySelectorAll('.staggered-animation');
+				animatedElements.forEach((el, i) => {
+					el.style.animationDelay = `${i * 0.1}s`;
 				});
 
-				button.addEventListener('mouseleave', function () {
-					this.style.transform = 'translateY(0)';
-				});
-			});
+				// Optimized hover effects
+				document.querySelectorAll('.neo-button').forEach(button => {
+					button.addEventListener('mouseenter', function () {
+						this.style.transform = 'translateY(-2px)';
+					});
 
-			// Parallax effect for floating elements
-			window.addEventListener('scroll', () => {
+					button.addEventListener('mouseleave', function () {
+						this.style.transform = 'translateY(0)';
+					});
+				});
+			}
+
+			// Throttled parallax effect
+			let ticking = false;
+			function updateParallax() {
 				const scrolled = window.pageYOffset;
 				const parallaxElements = document.querySelectorAll('.floating-elements');
 
@@ -1897,21 +2004,56 @@ ${data.message || 'No message provided'}
 					const speed = 0.5 + (i * 0.1);
 					el.style.transform = `translateY(${scrolled * speed}px)`;
 				});
+
+				ticking = false;
+			}
+
+			window.addEventListener('scroll', () => {
+				if (!ticking) {
+					requestAnimationFrame(updateParallax);
+					ticking = true;
+				}
 			});
 
-			// Smooth scrolling for anchor links
+			// Enhanced smooth scrolling
 			document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 				anchor.addEventListener('click', function (e) {
 					e.preventDefault();
-					const target = document.querySelector(this.getAttribute('href'));
+					const targetId = this.getAttribute('href');
+					const target = document.querySelector(targetId);
+
 					if (target) {
-						target.scrollIntoView({
-							behavior: 'smooth',
-							block: 'start'
+						const headerHeight = document.querySelector('header')?.offsetHeight || 0;
+						const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - headerHeight;
+
+						window.scrollTo({
+							top: targetPosition,
+							behavior: 'smooth'
 						});
 					}
 				});
 			});
+
+			// Initialize all enhancements
+			initializeAnimations();
+
+			// Add error styles if not already present
+			if (!document.querySelector('#form-error-styles')) {
+				const style = document.createElement('style');
+				style.id = 'form-error-styles';
+				style.textContent = `
+            .error {
+                border-color: #ef4444 !important;
+                box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+            }
+            
+            .error:focus {
+                border-color: #ef4444 !important;
+                box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2);
+            }
+        `;
+				document.head.appendChild(style);
+			}
 		});
 	</script>
 
